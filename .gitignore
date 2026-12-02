@@ -1,0 +1,7 @@
+CurrentClient.md
+*.gmail.html
+local.settings.txt
+.venv/
+__pycache__/
+.DS_Store
+.claude/settings.local.json

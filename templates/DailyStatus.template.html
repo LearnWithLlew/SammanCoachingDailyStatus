@@ -1,0 +1,57 @@
+<!--
+  Daily Status email template
+
+  Replace every {{PLACEHOLDER}} with validated, day-specific content.
+  Repeat TEAM_SECTION for Teams 1-3. Team headings are editorial summaries,
+  not fixed labels. Put the selected team quote immediately after its heading.
+  Lunch is intentionally excluded. Include TOMORROW_BOX and RESOURCES only when
+  supported by validated source material. Remove comments before sending.
+-->
+<div style="max-width: 720px; margin: 0 auto; color: #24313f; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.55;">
+  <img src="{{IMAGE_PATH}}" alt="{{IMAGE_ALT_TEXT}}" width="720" style="display: block; width: 100%; max-width: 720px; height: auto; margin: 0 0 24px 0; border: 0; border-radius: 8px;">
+
+  <h1 style="margin: 0; color: #172331; font-size: 28px; line-height: 1.2;">Daily Status - Day {{DAY_NUMBER}} - {{DAILY_TITLE}}</h1>
+  <p style="margin: 6px 0 24px 0; color: #617080; font-size: 15px;">{{FULL_DATE}}</p>
+
+  <div style="margin: 0 0 28px 0; padding: 18px 20px; background-color: #f2f5f8; border-left: 5px solid #d59a2f; border-radius: 4px;">
+    <h2 style="margin: 0 0 10px 0; color: #172331; font-size: 21px; line-height: 1.25;">TL;DR</h2>
+    <p style="margin: 0 0 12px 0;">{{OVERALL_SUMMARY_ONE_LINE}}</p>
+    <ul style="margin: 0; padding-left: 22px;">
+      <li style="margin: 0 0 7px 0;"><strong>Team 1:</strong> {{TEAM_1_MAIN_POINT_FRAGMENT}}</li>
+      <li style="margin: 0 0 7px 0;"><strong>Team 2:</strong> {{TEAM_2_MAIN_POINT_FRAGMENT}}</li>
+      <li style="margin: 0;"><strong>Team 3:</strong> {{TEAM_3_MAIN_POINT_FRAGMENT}}</li>
+    </ul>
+  </div>
+
+  <!-- TEAM_SECTION: Repeat once for each team. Add or remove body paragraphs as needed. -->
+  <h2 style="margin: 0 0 8px 0; color: #172331; font-size: 21px; line-height: 1.25;">Team {{TEAM_NUMBER}} — {{DAY_SPECIFIC_EDITORIAL_HEADING}}</h2>
+  <blockquote style="margin: 0 0 14px 0; padding: 14px 18px; background-color: #edf7f6; border-left: 5px solid #2b7a78; color: #244a4a; font-size: 18px; line-height: 1.45; font-style: italic;">&ldquo;{{TEAM_QUOTE}}&rdquo;{{OPTIONAL_QUOTE_ATTRIBUTION}}</blockquote>
+  <p style="margin: 0 0 10px 0;">{{TEAM_SUMMARY_SENTENCE}}</p>
+  <ul style="margin: 0 0 12px 0; padding-left: 22px;">
+    <li style="margin: 0 0 7px 0;"><strong>{{KEY_POINT_LABEL}}:</strong> {{KEY_POINT_TEXT}}</li>
+    <li style="margin: 0;"><strong>{{OPTIONAL_KEY_POINT_LABEL}}:</strong> {{OPTIONAL_KEY_POINT_TEXT}}</li>
+  </ul>
+
+  <!-- TOMORROW_BOX: Include only when the team has validated Tomorrow items. -->
+  <div style="margin: 0 0 24px 0; padding: 14px 16px; background-color: #fff8e8; border: 1px solid #d59a2f; border-left: 5px solid #d59a2f; border-radius: 4px;">
+    <h3 style="margin: 0 0 5px 0; color: #172331; font-size: 17px; line-height: 1.3;">Tomorrow</h3>
+    <p style="margin: 0 0 7px 0;">{{TOMORROW_ITEM}}</p>
+    <p style="margin: 0;">{{OPTIONAL_TOMORROW_ITEM}}</p>
+  </div>
+  <!-- END TEAM_SECTION -->
+
+  <h2 style="margin: 0 0 8px 0; color: #172331; font-size: 21px; line-height: 1.25;">Learning Hour — {{LEARNING_HOUR_TITLE}}</h2>
+  <p style="margin: 0 0 10px 0;">I {{LEARNING_HOUR_INTRO_SENTENCE}}</p>
+  <ul style="margin: 0 0 12px 0; padding-left: 22px;">
+    <li style="margin: 0 0 7px 0;"><strong>{{LEARNING_HOUR_LABEL}}:</strong> {{LEARNING_HOUR_POINT}}</li>
+    <li style="margin: 0;"><strong>{{OPTIONAL_LEARNING_HOUR_LABEL}}:</strong> {{OPTIONAL_LEARNING_HOUR_POINT}}</li>
+  </ul>
+  <p style="margin: 0; color: #617080; font-size: 14px;">{{HASHTAG_1}} &nbsp; {{HASHTAG_2}} &nbsp; {{HASHTAG_3}}</p>
+
+  <!-- RESOURCES: Optional. Include only useful, validated links. -->
+  <h2 style="margin: 24px 0 8px 0; color: #172331; font-size: 21px; line-height: 1.25;">Resources</h2>
+  <ul style="margin: 0; padding-left: 22px;">
+    <li style="margin: 0 0 7px 0;"><a href="{{RESOURCE_URL}}" style="color: #245b85;">{{RESOURCE_LABEL}}</a></li>
+    <li style="margin: 0;"><a href="{{OPTIONAL_RESOURCE_URL}}" style="color: #245b85;">{{OPTIONAL_RESOURCE_LABEL}}</a></li>
+  </ul>
+</div>

@@ -1,0 +1,5 @@
+# Copy to local.settings.txt (Git-ignored) and fill in.
+# The secret iCal URL is effectively a password for your whole calendar.
+ICAL_URL=https://calendar.google.com/calendar/ical/<your-calendar-id>/private-<secret>/basic.ics
+# Your own address, so you are left out of the people column.
+MY_EMAIL=<you@example.com>
